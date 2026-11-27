@@ -1,2 +1,5 @@
 # gate-sync
-Lightweight Remix utilities and helpers (gate-sync)
+
+Lightweight `Remix` utilities maintained by @zeni7hspark.
+
+- Focus: Observability first: logs that answer the question.
